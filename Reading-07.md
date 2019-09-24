@@ -1,3 +1,5 @@
+## Important Terms to Remember Regarding APIs
+
 **What is an API?**
 * Application Program Interface
 * Contract provided by one piece of software to another
@@ -12,3 +14,8 @@
 
 **HTTP Methods**
 * Get Requests: Retrieve data from a specified resource
+* POST Requests: Submit data to be processed to a specific resource
+* PUT Requests: Update a specified resource
+* DELETE Requests: Delete a specified resource 
+
+Endpoints are the URI/URL where the API can be accessed by a client application.

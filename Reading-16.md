@@ -1,0 +1,4 @@
+## "The Aggregation Pipeline Builder in MongoDB Compass provides the ability to create aggregation pipelines to process data." 
+([source](https://docs.mongodb.com/compass/master/aggregation-pipeline-builder/))
+
+This is an awesome feature, allowing you to pass documents in different collections through multiple phases of aggregation. After importing your data into mongo, you can access the collections through the Compass tool, and are able to then create stages of aggregation that your data will go through to give you your desired results. For instance you can group your data by a specific genre, like by State or Class. Through this tool, we're also able to save our aggregation pipelines in case you want to go back and use a similar aggregation route. 

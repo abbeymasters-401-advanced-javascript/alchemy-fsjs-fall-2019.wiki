@@ -1,9 +1,9 @@
 # Using React Routers
 
 There are three primary components of the React Router: 
-* routers (BrowserRouter or HashRouter)
-* route matchers (<Route> or <Switch>)
-* navigation (<Link>, <Navlink>, or <Redirect>)
+* routers `(BrowserRouter or HashRouter)`
+* route matchers `(<Route> or <Switch>)`
+* navigation `(<Link>, <Navlink>, or <Redirect>)`
 
 All of these have to be imported from react-router-dom. 
 
